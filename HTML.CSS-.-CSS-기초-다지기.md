@@ -12,4 +12,4 @@ width:가로크기px; padding:잘모른..px; border:테마굵기px; solid 색깔
 padding 은 가로와 세로를 조금 조정하는거 같네요.
 
 그리고 위에 .accent 를 사용했으니
-<span class="accent"> 를 넣어줘야죠!
+span class="accent" 를 넣어줘야죠!
